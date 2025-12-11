@@ -1,0 +1,9 @@
+@import "tailwindcss";
+body {
+  height: 100vh;
+  font-family: var(--font-nunito-sans);
+}
+/* :root {
+  --background: #ffffff;
+  --foreground: #171717;
+} */
