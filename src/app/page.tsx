@@ -1,12 +1,15 @@
-import Image from "next/image";
+import { FeaturesSection } from "./UI/FeaturesSection";
+import { Productivity } from "./UI/Productivy";
+import { Sections } from "./UI/Sections";
 import { UserComments } from "./UI/UserComments";
-import { Productivy } from "./UI/Productivy";
 
 export default function Home() {
   return (
-    <div>
-      <Productivy />
+    <div className="bg-[#ecfeff]">
+      <Productivity />
       <UserComments />
+      <FeaturesSection/>
+      <Sections/>
     </div>
   );
 }
